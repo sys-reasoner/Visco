@@ -1,8 +1,6 @@
-# Visco
-
 ## Overview
 
-**Visco** is an intelligent GUI automation agent that enables autonomous interaction with graphical user interfaces across mobile and desktop platforms. It can understand screen content, plan actions, and execute multi-step workflows to accomplish complex tasks.
+**Visco (Visual copilot)** is an intelligent GUI automation agent that enables autonomous interaction with graphical user interfaces across mobile and desktop platforms. It can understand screen content, plan actions, and execute multi-step workflows to accomplish complex tasks.
 
 > 📢 **Note**: Research paper and codes will be open-source in early months.
 
